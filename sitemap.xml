@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- About & Manifesto -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/about.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pillar 01: Digital & AI -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/pillars/digital-ai.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pillar 02: Skills & Career -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/pillars/skills-career.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pillar 03: Life & Finance -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/pillars/life-finance.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pillar 04: Health & Habits -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/pillars/health-habits.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pillar 05: Free Tools & Software -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/pillars/free-tools.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Guide 01: Free AI Tools -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/free-ai-tools.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 02: Spot Scams & Phishing -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/spot-scams-phishing.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 03: Free Resume & Portfolio -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/free-resume-portfolio.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 04: Self-Taught Coding & Design Roadmap -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/zero-cost-coding-design.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 05: Professional Emails -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/professional-emails.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 06: Zero-Based Budget -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/zero-based-budget.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 07: Personal Documents & Passwords -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/personal-docs-passwords.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 08: Bodyweight Strength Routine -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/bodyweight-strength.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 09: Sleep & Focus Checklist -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/sleep-focus-checklist.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 10: Budget Nutrition Basics -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/budget-nutrition.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 11: Free Software Alternatives -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/free-software-alternatives.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 12: Open-Source Utilities -->
+  <url>
+    <loc>https://everything-for-everyone-free.pages.dev/guides/open-source-utilities.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

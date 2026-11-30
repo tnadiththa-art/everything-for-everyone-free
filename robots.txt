@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everything-for-everyone-free.pages.dev/sitemap.xml

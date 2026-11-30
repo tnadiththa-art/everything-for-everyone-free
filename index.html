@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Free, open-access tutorials and practical everyday life guides for everyone — zero paywalls, zero sign-ups.">
   <title>Everything for Everyone Free — Open-Access Guides for Life & Tech</title>
+  <!-- Canonical & OpenGraph Meta Tags -->
+  <link rel="canonical" href="https://everything-for-everyone-free.pages.dev/">
+  <meta property="og:title" content="Everything for Everyone Free — Open-Access Guides for Life & Tech">
+  <meta property="og:description" content="Free, open-access tutorials and practical everyday life guides for everyone — zero paywalls, zero sign-ups.">
+  <meta property="og:url" content="https://everything-for-everyone-free.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Everything for Everyone Free">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Everything for Everyone Free — Open-Access Guides for Life & Tech">
+  <meta name="twitter:description" content="Free, open-access tutorials and practical everyday life guides for everyone — zero paywalls, zero sign-ups.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -99,6 +110,33 @@
       </div>
     </section>
 
+    <!-- Instant Guide Search Section -->
+    <section id="search" class="container" style="padding-top: var(--space-3xl); padding-bottom: var(--space-md);">
+      <div class="search-box-wrapper">
+        <div class="section-header" style="margin-bottom: var(--space-md);">
+          <div class="section-tag">Instant Finder</div>
+          <h2 class="section-title" style="font-size: clamp(1.4rem, 2.5vw, 1.8rem);">Search All 12 Guides</h2>
+          <p class="section-desc" style="font-size: var(--font-size-sm); margin-inline: auto;">Filter tutorials in real time by keyword, tool, topic, or pillar.</p>
+        </div>
+        <div class="search-input-group">
+          <span class="search-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" x2="16.65"/></svg>
+          </span>
+          <input
+            type="search"
+            id="guide-search-input"
+            class="search-input"
+            placeholder="Type to filter guides (e.g. AI, resume, coding, budget, sleep, OBS, calisthenics...)"
+            aria-label="Search all guides by title, topic, or keyword"
+            autocomplete="off"
+          />
+          <button id="search-clear-btn" class="search-clear-btn" aria-label="Clear search query" style="display: none;">✕</button>
+        </div>
+        <div id="search-status" class="search-status" aria-live="polite"></div>
+        <div id="search-results-grid" class="search-results-grid" style="display: none;"></div>
+      </div>
+    </section>
+
     <!-- 5-Pillar Navigation Grid -->
     <section id="pillars" class="container" style="padding-block: var(--space-3xl);">
       <div class="section-header">
@@ -156,7 +194,7 @@
             <span class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
             </span>
-            <span class="badge badge-emerald">3 Guides Coming Dec 16</span>
+            <span class="badge badge-emerald">2/2 Guides Live</span>
           </div>
           <h3 class="card-title">
             Life &amp; Finance
@@ -177,7 +215,7 @@
             <span class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
             </span>
-            <span class="badge">2 Guides Coming Dec 16</span>
+            <span class="badge badge-emerald">3/3 Guides Live</span>
           </div>
           <h3 class="card-title">
             Health &amp; Habits
@@ -198,7 +236,7 @@
             <span class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
             </span>
-            <span class="badge">2 Guides Coming Dec 16</span>
+            <span class="badge badge-emerald">2/2 Guides Live</span>
           </div>
           <h3 class="card-title">
             Free Tools &amp; Software
@@ -217,17 +255,17 @@
 
     <!-- Launch Roadmap Banner -->
     <section id="roadmap" class="container" style="padding-bottom: var(--space-4xl);">
-      <aside class="roadmap-banner" aria-label="Platform Launch Announcement">
+      <aside class="roadmap-banner" aria-label="Platform Launch Status">
         <div class="roadmap-body">
           <div class="roadmap-badge-wrap">
-            <span class="badge badge-cyan">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              Full Launch Roadmap
+            <span class="badge badge-emerald">
+              <span class="pulse-dot" aria-hidden="true" style="background-color: var(--color-emerald);"></span>
+              Launch Ready · 12/12 Guides Live
             </span>
           </div>
-          <h3 class="roadmap-title">Full Platform Launch · December 16, 2026</h3>
+          <h3 class="roadmap-title">All 12 Flagship Tutorials Published &amp; Open to All</h3>
           <p class="roadmap-desc">
-            We are launching with <strong>12 flagship tutorials</strong> across all 5 pillars—complete with step-by-step checklists, downloadable templates, and zero paywalls forever.
+            All 5 foundational pillars are now fully populated with <strong>12 complete, verified tutorials</strong>—step-by-step checklists, downloadable templates, and zero paywalls forever.
           </p>
         </div>
         <div class="roadmap-action">
