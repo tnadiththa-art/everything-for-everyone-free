@@ -235,6 +235,16 @@ const ALL_GUIDES = [
     badge: 'Guide #12 · 6 Min Read',
     desc: 'Essential open-source tools for study and daily digital workflows: VLC, OBS Studio, HandBrake, 7-Zip, and Anki.',
     keywords: 'utilities open source vlc obs studio handbrake 7zip anki study screen recording video compression flashcards tools'
+  },
+  {
+    id: 13,
+    title: 'Automotive & Spare Parts Catalog',
+    url: 'pillars/automotive.html',
+    pillar: 'Automotive',
+    pillarColor: 'var(--pillar-automotive)',
+    badge: 'Pillar 06 · Interactive Catalog',
+    desc: 'Searchable open database of verified vehicle replacement parts, OEM numbers, cross-references, and DIY maintenance specs.',
+    keywords: 'automotive spare parts car repair vehicle oil filter brake pads air filter spark plug timing belt shock absorber alternator suspension electrical brakes engine maintenance denso bosch kyb moog gates diy mechanic'
   }
 ];
 

@@ -48,6 +48,7 @@
   --pillar-finance: #34d399;
   --pillar-health: #fbbf24;
   --pillar-tools: #f472b6;
+  --pillar-automotive: #fb923c;
 
   /* Spacing Scale (Mobile-first) */
   --space-xs: 0.25rem;   /* 4px */
@@ -420,6 +421,7 @@ a.card:hover,
 .pillar-finance { --pillar-color: var(--pillar-finance); }
 .pillar-health { --pillar-color: var(--pillar-health); }
 .pillar-tools { --pillar-color: var(--pillar-tools); }
+.pillar-automotive { --pillar-color: var(--pillar-automotive); }
 
 .card-icon {
   font-size: 1.75rem;
@@ -1920,5 +1922,46 @@ tbody tr:hover {
   border-radius: var(--radius-md);
   color: var(--color-text-muted);
 }
+
+/* --- Spare Parts Catalog Component --- */
+.catalog-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.filter-btn {
+  background-color: var(--color-surface);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: inherit;
+}
+
+.filter-btn:hover {
+  color: var(--color-text-white);
+  border-color: var(--pillar-automotive);
+}
+
+.filter-btn.active {
+  background-color: var(--pillar-automotive);
+  color: #0b1117;
+  border-color: var(--pillar-automotive);
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(251, 146, 60, 0.35);
+}
+
 
 

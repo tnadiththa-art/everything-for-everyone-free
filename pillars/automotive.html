@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Automotive &amp; Spare Parts Pillar: Searchable open catalog of verified automotive replacement parts, cross-references, OEM part numbers, and DIY maintenance essentials.">
+  <title>Automotive &amp; Spare Parts — Everything for Everyone Free</title>
+  <!-- Canonical & OpenGraph Meta Tags -->
+  <link rel="canonical" href="https://everything-for-everyone-free.pages.dev/pillars/automotive.html">
+  <meta property="og:title" content="Automotive &amp; Spare Parts — Everything for Everyone Free">
+  <meta property="og:description" content="Searchable open catalog of verified automotive replacement parts, cross-references, OEM part numbers, and DIY maintenance essentials.">
+  <meta property="og:url" content="https://everything-for-everyone-free.pages.dev/pillars/automotive.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Everything for Everyone Free">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Automotive &amp; Spare Parts — Everything for Everyone Free">
+  <meta name="twitter:description" content="Searchable open catalog of verified automotive replacement parts, cross-references, OEM part numbers, and DIY maintenance essentials.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="pillar-automotive">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo" aria-label="Everything for Everyone Free Homepage">
+        <span class="brand-icon">E</span>
+        <span>Everything for Everyone <span class="brand-highlight">Free</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-inner"></span>
+        </span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="../index.html#pillars" class="nav-dropdown-trigger active" aria-haspopup="true">Pillars <span class="dropdown-arrow" aria-hidden="true">▾</span></a>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="digital-ai.html" role="menuitem">Digital &amp; AI</a>
+              <a href="skills-career.html" role="menuitem">Skills &amp; Career</a>
+              <a href="life-finance.html" role="menuitem">Life &amp; Finance</a>
+              <a href="health-habits.html" role="menuitem">Health &amp; Habits</a>
+              <a href="free-tools.html" role="menuitem">Free Tools</a>
+              <a href="automotive.html" class="active" aria-current="page" role="menuitem">Automotive</a>
+            </div>
+          </li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ul class="breadcrumbs">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#pillars">Pillars</a></li>
+            <li aria-current="page">Automotive &amp; Spare Parts</li>
+          </ul>
+        </nav>
+        <div class="hero-badge badge badge-emerald" style="color: var(--pillar-automotive);">
+          <span class="card-icon" style="margin-bottom: 0; font-size: 1rem;">🚗</span>
+          <span>Pillar 06 · Mechanical Autonomy</span>
+        </div>
+        <h1 class="page-title">Automotive &amp; Spare Parts Catalog</h1>
+        <p class="page-intro">
+          A free, open-access reference directory of verified vehicle replacement parts, part numbers, cross-references, and compatibility guides to help you maintain your vehicle without dealership markups.
+        </p>
+      </div>
+    </header>
+
+    <div class="container" style="padding-bottom: var(--space-4xl);">
+      <div class="content-grid">
+        <section class="main-content">
+          <!-- Overview / Mission -->
+          <article class="card topic-block">
+            <div class="topic-header">
+              <h2>Right to Repair &amp; Part Transparency</h2>
+              <span class="badge topic-status">Core Focus</span>
+            </div>
+            <p>
+              Vehicle ownership costs are frequently inflated by opaque part numbering systems, proprietary dealership software, and exorbitant labor markups on routine replacements. We believe vehicle owners and independent mechanics deserve open, structured part specifications so they can identify exact matches, avoid counterfeit components, and safely repair their own machines.
+            </p>
+            <div class="callout" style="border-left: 4px solid var(--pillar-automotive); background-color: rgba(251, 146, 60, 0.05);">
+              <h4 style="color: var(--pillar-automotive);">🔧 Zero-Markup Philosophy</h4>
+              <p style="margin-bottom: 0;">
+                All cross-references and specifications in this catalog are non-commercial and strictly informational. Always verify engine displacement, trim year, and VIN compatibility before ordering parts.
+              </p>
+            </div>
+          </article>
+
+          <!-- Searchable Spare Parts Catalog -->
+          <article class="card topic-block" id="catalog-section" style="border-top: 3px solid var(--pillar-automotive);">
+            <div class="topic-header" style="flex-wrap: wrap; gap: var(--space-sm);">
+              <div>
+                <h2>Interactive Spare Parts Catalog</h2>
+                <p style="color: var(--color-text-muted); font-size: var(--font-size-sm); margin-bottom: 0;">
+                  Live search across part numbers, component names, brands, or vehicle models.
+                </p>
+              </div>
+              <span id="parts-counter" class="badge badge-emerald">Loading Catalog...</span>
+            </div>
+
+            <!-- Search & Filter Controls -->
+            <div class="catalog-controls">
+              <!-- Live Search Input -->
+              <div class="search-input-group">
+                <span class="search-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" x2="16.65"/></svg>
+                </span>
+                <input
+                  type="search"
+                  id="parts-search-input"
+                  class="search-input"
+                  placeholder="Search by Part No., Component Name, or Vehicle (e.g. D1303, Oil Filter, Corolla, Civic)..."
+                  aria-label="Search spare parts catalog"
+                  autocomplete="off"
+                />
+                <button id="parts-clear-btn" class="search-clear-btn" aria-label="Clear part search" style="display: none;">✕</button>
+              </div>
+
+              <!-- Category Filter Buttons -->
+              <div class="catalog-filters" role="group" aria-label="Filter parts by category">
+                <button type="button" class="filter-btn active" data-category="All">All Categories</button>
+                <button type="button" class="filter-btn" data-category="Engine">Engine</button>
+                <button type="button" class="filter-btn" data-category="Brakes">Brakes</button>
+                <button type="button" class="filter-btn" data-category="Filters">Filters</button>
+                <button type="button" class="filter-btn" data-category="Suspension">Suspension</button>
+                <button type="button" class="filter-btn" data-category="Electrical">Electrical</button>
+              </div>
+            </div>
+
+            <!-- Parts Table Container -->
+            <div class="table-container" id="parts-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Part Number</th>
+                    <th>Component Name</th>
+                    <th>Category</th>
+                    <th>Brand</th>
+                    <th>Compatible Models</th>
+                    <th>Notes &amp; Spec</th>
+                  </tr>
+                </thead>
+                <tbody id="parts-table-body">
+                  <tr>
+                    <td colspan="6" style="text-align: center; padding: var(--space-xl); color: var(--color-text-muted);">
+                      Loading spare parts catalog...
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div id="parts-empty-state" class="search-empty-state" style="display: none;">
+              <p style="font-size: 1.1rem; font-weight: 600; color: var(--color-text-white); margin-bottom: var(--space-xs);">
+                No matching spare parts found
+              </p>
+              <p style="font-size: var(--font-size-sm); margin-bottom: 0;">
+                Try searching for broader keywords like <strong>Filter</strong>, <strong>Brake</strong>, <strong>Toyota</strong>, <strong>Honda</strong>, or selecting <strong>All Categories</strong>.
+              </p>
+            </div>
+          </article>
+
+          <!-- DIY Maintenance Guidance -->
+          <article class="card topic-block">
+            <div class="topic-header">
+              <h2>DIY Vehicle Maintenance Best Practices</h2>
+              <span class="badge topic-status">Safety Protocols</span>
+            </div>
+            <ul style="padding-left: var(--space-lg); color: var(--color-text-muted); display: flex; flex-direction: column; gap: var(--space-sm);">
+              <li><strong>Always Use Jack Stands:</strong> Never work beneath a vehicle supported only by a hydraulic floor jack. Always place rated jack stands beneath factory pinch welds or frame rails.</li>
+              <li><strong>Torque to Factory Specification:</strong> Use a calibrated torque wrench for spark plugs, caliper bracket bolts, and lug nuts to prevent stripped threads or wheel detachment.</li>
+              <li><strong>Dispose of Fluids Responsibly:</strong> Engine oil, transmission fluid, and coolant must be collected in sealed containers and taken to local municipal recycling points or participating auto supply shops.</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+          <h3>Explore All 6 Pillars</h3>
+          <ul class="sidebar-list">
+            <li><a href="digital-ai.html">🤖 Digital &amp; AI</a></li>
+            <li><a href="skills-career.html">💼 Skills &amp; Career</a></li>
+            <li><a href="life-finance.html">💳 Life &amp; Finance</a></li>
+            <li><a href="health-habits.html">🌿 Health &amp; Habits</a></li>
+            <li><a href="free-tools.html">🔧 Free Tools &amp; Software</a></li>
+            <li><a href="automotive.html" style="color: var(--pillar-automotive); font-weight: 600;">🚗 Automotive &amp; Spare Parts</a></li>
+          </ul>
+
+          <h3 style="margin-top: var(--space-xl);">Pillar Resources</h3>
+          <ul class="sidebar-list">
+            <li><a href="#catalog-section" style="color: var(--pillar-automotive); font-weight: 600;">📦 Spare Parts Catalog</a></li>
+            <li><a href="../about.html">About the Manifesto</a></li>
+            <li><a href="../index.html">Back to Home</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo" aria-label="Everything for Everyone Free Homepage">
+            <span class="brand-icon">E</span>
+            <span>Everything for Everyone <span class="brand-highlight">Free</span></span>
+          </a>
+          <p class="footer-tagline">
+            100% Free, Open-Access Practical Guides for Everyone
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4>Pillars</h4>
+            <ul>
+              <li><a href="digital-ai.html">Digital &amp; AI</a></li>
+              <li><a href="skills-career.html">Skills &amp; Career</a></li>
+              <li><a href="life-finance.html">Life &amp; Finance</a></li>
+              <li><a href="health-habits.html">Health &amp; Habits</a></li>
+              <li><a href="free-tools.html">Free Tools</a></li>
+              <li><a href="automotive.html">Automotive</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../index.html#pillars">The 6 Pillars</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Everything for Everyone Free</p>
+        <p>Semantic HTML5 · Zero external frameworks</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+
+  <!-- Client-side Parts Catalog Logic -->
+  <script>
+    (function() {
+      let partsData = [];
+      let activeCategory = 'All';
+
+      const searchInput = document.getElementById('parts-search-input');
+      const clearBtn = document.getElementById('parts-clear-btn');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const tableBody = document.getElementById('parts-table-body');
+      const counterEl = document.getElementById('parts-counter');
+      const emptyStateEl = document.getElementById('parts-empty-state');
+      const tableWrap = document.getElementById('parts-table-wrap');
+
+      // Embedded starter fallback in case of direct file:// protocol browser sandbox
+      const FALLBACK_PARTS = [
+        {
+          "partNumber": "FL-910S",
+          "name": "Spin-On Engine Oil Filter",
+          "category": "Filters",
+          "compatibleModels": ["Ford Focus 2.0L (2012-2018)", "Ford Escape 1.5L/2.0L (2013-2019)", "Ford Fusion (2013-2020)"],
+          "brand": "Motorcraft",
+          "notes": "Silicone anti-drainback valve; rated for 10,000-mile synthetic oil change intervals."
+        },
+        {
+          "partNumber": "D1303",
+          "name": "Ceramic Front Brake Pad Set",
+          "category": "Brakes",
+          "compatibleModels": ["Nissan Altima 2.5L/3.5L (2007-2018)", "Nissan Maxima (2009-2021)", "Nissan Murano (2009-2014)"],
+          "brand": "Akebono",
+          "notes": "Ultra-low dust ceramic formulation; includes stainless steel anti-rattle hardware clips."
+        },
+        {
+          "partNumber": "17801-21050",
+          "name": "Pleated Paper Engine Air Filter",
+          "category": "Filters",
+          "compatibleModels": ["Toyota Corolla 1.8L (2009-2019)", "Toyota Matrix 1.8L (2009-2014)", "Pontiac Vibe (2009-2010)"],
+          "brand": "Denso",
+          "notes": "High-density multi-fiber media; inspect every 12,000 miles, replace at 24,000 miles."
+        },
+        {
+          "partNumber": "SK20R11",
+          "name": "Long-Life Iridium Spark Plug",
+          "category": "Engine",
+          "compatibleModels": ["Toyota Camry 2.4L (2002-2009)", "Toyota RAV4 2.4L (2004-2008)", "Scion tC 2.4L (2005-2010)"],
+          "brand": "Denso",
+          "notes": "0.7mm laser-welded iridium center electrode; pre-gapped to 1.1mm; 100,000-mile service life."
+        },
+        {
+          "partNumber": "TCKWP295",
+          "name": "Timing Belt & Water Pump Complete Kit",
+          "category": "Engine",
+          "compatibleModels": ["Honda Civic 1.7L D17A1/D17A2 (2001-2005)"],
+          "brand": "Gates",
+          "notes": "Includes timing belt, tensioner pulley, water pump with gasket, and camshaft/crankshaft oil seals."
+        },
+        {
+          "partNumber": "334338",
+          "name": "Excel-G Twin-Tube Front Gas Strut",
+          "category": "Suspension",
+          "compatibleModels": ["Toyota Corolla (2003-2008)", "Toyota Matrix (2003-2008)"],
+          "brand": "KYB",
+          "notes": "Nitrogen gas-charged twin-tube design; restores factory ride height and dampening control."
+        },
+        {
+          "partNumber": "K90342",
+          "name": "Heavy-Duty Front Sway Bar End Link",
+          "category": "Suspension",
+          "compatibleModels": ["Honda Accord (1998-2007)", "Acura TL (1999-2008)", "Acura TSX (2004-2008)"],
+          "brand": "MOOG",
+          "notes": "Greasable socket design with wrench flats for easy installation and extended joint life."
+        },
+        {
+          "partNumber": "120.40046",
+          "name": "Premium Solid Rear Brake Rotor",
+          "category": "Brakes",
+          "compatibleModels": ["Honda Civic (2006-2015)", "Acura ILX (2013-2018)"],
+          "brand": "Centric Parts",
+          "notes": "E-coating anti-corrosion finish on non-friction surfaces; precision double-disc ground finish."
+        },
+        {
+          "partNumber": "AL2400X",
+          "name": "100-Amp Remanufactured Alternator",
+          "category": "Electrical",
+          "compatibleModels": ["Honda Civic 1.8L (2006-2011)"],
+          "brand": "Bosch",
+          "notes": "100% full-load factory tested; includes internal voltage regulator and rectifier diodes."
+        },
+        {
+          "partNumber": "234-9017",
+          "name": "Air/Fuel Ratio Upstream Oxygen Sensor",
+          "category": "Electrical",
+          "compatibleModels": ["Honda CR-V 2.4L (2002-2004)"],
+          "brand": "Denso",
+          "notes": "OE-exact connector and wire harness length; crucial for fuel-trim regulation."
+        }
+      ];
+
+      function getCategoryBadgeColor(cat) {
+        switch (cat) {
+          case 'Engine': return 'var(--pillar-health)';
+          case 'Brakes': return '#f87171';
+          case 'Filters': return 'var(--color-cyan)';
+          case 'Suspension': return 'var(--pillar-career)';
+          case 'Electrical': return 'var(--color-emerald)';
+          default: return 'var(--color-text-muted)';
+        }
+      }
+
+      function renderParts(parts) {
+        if (!parts || parts.length === 0) {
+          tableWrap.style.display = 'none';
+          emptyStateEl.style.display = 'block';
+          counterEl.textContent = '0 Parts Found';
+          counterEl.className = 'badge';
+          return;
+        }
+
+        tableWrap.style.display = 'block';
+        emptyStateEl.style.display = 'none';
+        counterEl.textContent = `${parts.length} Part${parts.length === 1 ? '' : 's'} Listed`;
+        counterEl.className = 'badge badge-emerald';
+
+        tableBody.innerHTML = parts.map(item => {
+          const badgeColor = getCategoryBadgeColor(item.category);
+          const modelsList = Array.isArray(item.compatibleModels)
+            ? item.compatibleModels.join(', ')
+            : item.compatibleModels;
+
+          return `
+            <tr>
+              <td>
+                <code style="color: var(--pillar-automotive); font-weight: 700;">${escapeHtml(item.partNumber)}</code>
+              </td>
+              <td style="font-weight: 600; color: var(--color-text-white);">
+                ${escapeHtml(item.name)}
+              </td>
+              <td>
+                <span class="badge" style="color: ${badgeColor}; border-color: ${badgeColor}; font-size: 0.72rem;">
+                  ${escapeHtml(item.category)}
+                </span>
+              </td>
+              <td style="color: var(--color-text-muted); font-weight: 500;">
+                ${escapeHtml(item.brand)}
+              </td>
+              <td style="font-size: var(--font-size-xs); color: var(--color-text-body); max-width: 260px;">
+                ${escapeHtml(modelsList)}
+              </td>
+              <td style="font-size: var(--font-size-xs); color: var(--color-text-dim); max-width: 240px;">
+                ${escapeHtml(item.notes || '—')}
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function filterParts() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        clearBtn.style.display = query ? 'block' : 'none';
+
+        const filtered = partsData.filter(item => {
+          const matchesCategory = activeCategory === 'All' || item.category === activeCategory;
+          if (!matchesCategory) return false;
+
+          if (!query) return true;
+
+          const modelsStr = Array.isArray(item.compatibleModels) ? item.compatibleModels.join(' ') : item.compatibleModels;
+          const searchHaystack = `${item.partNumber} ${item.name} ${item.category} ${item.brand} ${modelsStr} ${item.notes || ''}`.toLowerCase();
+
+          return query.split(/\s+/).every(term => searchHaystack.includes(term));
+        });
+
+        renderParts(filtered);
+      }
+
+      // Initialize event listeners
+      searchInput.addEventListener('input', filterParts);
+
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        filterParts();
+        searchInput.focus();
+      });
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeCategory = btn.getAttribute('data-category');
+          filterParts();
+        });
+      });
+
+      // Load data with graceful fallback
+      fetch('../data/spare-parts.json')
+        .then(res => {
+          if (!res.ok) throw new Error('Network error');
+          return res.json();
+        })
+        .then(data => {
+          partsData = data;
+          filterParts();
+        })
+        .catch(err => {
+          console.warn('Loading fallback parts data:', err);
+          partsData = FALLBACK_PARTS;
+          filterParts();
+        });
+    })();
+  </script>
+</body>
+</html>

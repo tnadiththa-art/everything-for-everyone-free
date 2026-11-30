@@ -1,0 +1,114 @@
+[
+  {
+    "partNumber": "FL-910S",
+    "name": "Spin-On Engine Oil Filter",
+    "category": "Filters",
+    "compatibleModels": [
+      "Ford Focus 2.0L (2012-2018)",
+      "Ford Escape 1.5L/2.0L (2013-2019)",
+      "Ford Fusion 1.5L/2.0L (2013-2020)"
+    ],
+    "brand": "Motorcraft",
+    "notes": "Silicone anti-drainback valve; rated for 10,000-mile synthetic oil change intervals."
+  },
+  {
+    "partNumber": "D1303",
+    "name": "Ceramic Front Brake Pad Set",
+    "category": "Brakes",
+    "compatibleModels": [
+      "Nissan Altima 2.5L/3.5L (2007-2018)",
+      "Nissan Maxima 3.5L (2009-2021)",
+      "Nissan Murano 3.5L (2009-2014)"
+    ],
+    "brand": "Akebono",
+    "notes": "Ultra-low dust ceramic formulation; includes stainless steel anti-rattle abutment hardware."
+  },
+  {
+    "partNumber": "17801-21050",
+    "name": "Pleated Paper Engine Air Filter",
+    "category": "Filters",
+    "compatibleModels": [
+      "Toyota Corolla 1.8L (2009-2019)",
+      "Toyota Matrix 1.8L (2009-2014)",
+      "Pontiac Vibe 1.8L (2009-2010)"
+    ],
+    "brand": "Denso",
+    "notes": "High-density multi-fiber media; inspect every 12,000 miles, replace at 24,000 miles."
+  },
+  {
+    "partNumber": "SK20R11",
+    "name": "Long-Life Iridium Spark Plug",
+    "category": "Engine",
+    "compatibleModels": [
+      "Toyota Camry 2.4L (2002-2009)",
+      "Toyota RAV4 2.4L (2004-2008)",
+      "Scion tC 2.4L (2005-2010)"
+    ],
+    "brand": "Denso",
+    "notes": "0.7mm laser-welded iridium center electrode; pre-gapped to 1.1mm; 100,000-mile service life."
+  },
+  {
+    "partNumber": "TCKWP295",
+    "name": "Timing Belt & Water Pump Complete Kit",
+    "category": "Engine",
+    "compatibleModels": [
+      "Honda Civic 1.7L D17A1/D17A2 (2001-2005)"
+    ],
+    "brand": "Gates",
+    "notes": "Includes timing belt, tensioner pulley, water pump with seal, and camshaft/crankshaft oil seals."
+  },
+  {
+    "partNumber": "334338",
+    "name": "Excel-G Twin-Tube Front Gas Strut",
+    "category": "Suspension",
+    "compatibleModels": [
+      "Toyota Corolla (2003-2008)",
+      "Toyota Matrix (2003-2008)"
+    ],
+    "brand": "KYB",
+    "notes": "Nitrogen gas-charged twin-tube design; restores factory ride height and dampening stability."
+  },
+  {
+    "partNumber": "K90342",
+    "name": "Heavy-Duty Front Sway Bar End Link",
+    "category": "Suspension",
+    "compatibleModels": [
+      "Honda Accord (1998-2007)",
+      "Acura TL (1999-2008)",
+      "Acura TSX (2004-2008)"
+    ],
+    "brand": "MOOG",
+    "notes": "Greasable ball joint with wrench flats for easy maintenance and extended joint longevity."
+  },
+  {
+    "partNumber": "120.40046",
+    "name": "Premium Solid Rear Brake Rotor",
+    "category": "Brakes",
+    "compatibleModels": [
+      "Honda Civic (2006-2015)",
+      "Acura ILX (2013-2018)"
+    ],
+    "brand": "Centric Parts",
+    "notes": "E-coating anti-corrosion finish on non-friction surfaces; precision double-disc ground finish."
+  },
+  {
+    "partNumber": "AL2400X",
+    "name": "100-Amp Remanufactured Alternator",
+    "category": "Electrical",
+    "compatibleModels": [
+      "Honda Civic 1.8L (2006-2011)"
+    ],
+    "brand": "Bosch",
+    "notes": "100% full-load factory tested; includes internal voltage regulator and heavy-duty rectifier."
+  },
+  {
+    "partNumber": "234-9017",
+    "name": "Air/Fuel Ratio Upstream Oxygen Sensor",
+    "category": "Electrical",
+    "compatibleModels": [
+      "Honda CR-V 2.4L (2002-2004)"
+    ],
+    "brand": "Denso",
+    "notes": "OE-exact harness length and connector; critical for fuel-trim optimization and emissions compliance."
+  }
+]
